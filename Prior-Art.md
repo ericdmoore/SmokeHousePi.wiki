@@ -8,3 +8,6 @@
 * https://www.youtube.com/watch?v=-JCOAqRopGM
 
 * https://www.instructables.com/id/PID-Control-for-CPU-Temperature-of-Raspberry-Pi/
+
+* https://www.sparkfun.com/products/13266
+
