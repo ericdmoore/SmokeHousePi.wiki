@@ -25,8 +25,8 @@ Wow. When you do something you go-all-out. We like that. Can we be friends? The 
 
 #### To get started with "Full-Monty"
 
-1. The setup is very similair to the `Half-Monty` - except that you are adding the LCD screen.
-2. but instead of looking at the lights like some technician, you can read the LCD display, with style and sophistication. the LCD will tell you how to connect based on your wifi situation, and it will show useful readouts so that you don't even have to get your phone out of your pocket (for those 30 minutes when you are working on your mindfulness)
+1. The setup is very similar to the `Half-Monty` - except that you are adding the LCD screen.
+2. Instead of looking at the lights like some technician, you read the LCD display, with style and sophistication. The LCD tells you how to connect to your `SmokeHousePi` based on your wifi situation, and it will show useful read outs so that you don't even have to get your phone out of your pocket (for those 30 minutes when you are working on your mindfulness)
 
 ## Component Table
 | Setup | Price |   Item |
