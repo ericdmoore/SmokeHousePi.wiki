@@ -6,7 +6,7 @@
 
 A. Along the cook time BBQPi might ask: `Ready to add the chicken? [Yes/No]`
 
-Where `No` might prompt response of "ok we can adjust the temps so that the chicken cooks a little faster, but this will make it and the brisket more tough"
+  - `No` might prompt response of "ok we can adjust the temps so that the chicken cooks a little faster, but this will make it and the brisket more tough"
 
 B. Along the cook, the LCD reads a graph of target temp and actual temp. (Error Variance)
 C. Along the cook, the local web app is addressable at `smokehousepi.local` and only on your personal wifi.
