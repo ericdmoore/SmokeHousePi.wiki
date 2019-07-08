@@ -14,13 +14,15 @@
 
 **Raspberry Pi** (rPi) : $55
 
-**Minimum Project** : rPi + $5
+**Minimum Project** : rPi + $5 = $60
 
-**Half Monty** : Min + $73
+**Half Monty** : Min + $73 = $133
 
-**Full Monty** : Half + $129
+**Full Monty** : Half + $129 = $262
 
-**A La Carte** =Additional Food Probes (works with up to 4)= $50 /each
+**A La Carte** 
+
+- Additional Food Probes (works with up to 4)= $50/each
  
 
 
