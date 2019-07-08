@@ -1,7 +1,7 @@
 ## Component Table
 | Setup | Price |   Item |
 | ---- |-------|-------------|
-| min   | $43 USD | [ Raspberry Pi w/ Power Supply](//amzn.to/2XB55W7) | 
+| min   | $43 USD | [ Raspberry Pi (rPi) w/ Power Supply](//amzn.to/2XB55W7) | 
 | min   | $ 8 USD | [ SD Card for rPi](//amzn.to/2LJQaBV) | 
 | min   | $ 5 USD | [ Pit Probe ](//www.sparkfun.com/products/13715) | 
 | half  | $45 USD | [ Relays for fan?](//www.sparkfun.com/products/14150) | 
@@ -13,7 +13,7 @@
 
 ## Totals
 
-**rPi Kit** (rPi) : $51
+**rPi Kit** : $51
 
 **Minimum Project** : rPi + $5 = $56
 
