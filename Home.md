@@ -1,1 +1,1 @@
-Welcome to the SmokeHousePi wiki!
+![SmokeHousePI Logo](/art/exports/LargeSq%402x.png)
