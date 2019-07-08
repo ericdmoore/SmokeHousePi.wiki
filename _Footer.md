@@ -1,0 +1,1 @@
+![SmokeHousePi Logo Wide](https://raw.githack.com/ericdmoore/SmokeHousePi/master/art/exports/Rect4x1.svg)
