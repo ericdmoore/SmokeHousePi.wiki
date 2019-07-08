@@ -1,7 +1,8 @@
 ## Component Table
 | Setup | Price |   Item |
 | ---- |-------|-------------|
-| min   | $55 USD | [ Raspberry Pi + Power Supply ](//amzn.to/2XtNlak) | 
+| min   | $43 USD | [ Raspberry Pi w/ Power Supply](//amzn.to/2XB55W7) | 
+| min   | $ 8 USD | [ SD Card for rPi](//amzn.to/2LJQaBV) | 
 | min   | $ 5 USD | [ Pit Probe ](//www.sparkfun.com/products/13715) | 
 | half  | $45 USD | [ Relays for fan?](//www.sparkfun.com/products/14150) | 
 | half  | $22 USD | [ Weather Proof Case](//amzn.to/2JlQ2H1) | 
@@ -12,13 +13,13 @@
 
 ## Totals
 
-**Raspberry Pi** (rPi) : $55
+**rPi Kit** (rPi) : $51
 
-**Minimum Project** : rPi + $5 = $60
+**Minimum Project** : rPi + $5 = $56
 
-**Half Monty** : Min + $73 = $133
+**Half Monty** : Min + $73 = $129
 
-**Full Monty** : Half + $129 = $262
+**Full Monty** : Half + $129 = $258
 
 **A La Carte** 
 
