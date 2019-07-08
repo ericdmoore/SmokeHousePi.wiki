@@ -9,6 +9,3 @@
 | full  | $27 USD | [LCD Display](//www.sparkfun.com/products/14040) |
 | full  | $52 USD | [Food Probe ](www.thermoworks.com/THS-113-177) |
 | full  | $50 USD | [Open Lid Sensor ](https://www.sparkfun.com/products/15244) |
-| TOTAL | $60 USD + tax | Minimum Setup |
-| TOTAL | $88 USD + tax |   Half Monty Setup |
-| TOTAL | $217 USD + tax |  Full Monty Setup |
