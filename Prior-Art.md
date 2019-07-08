@@ -1,2 +1,9 @@
 
 https://pibbqmonitor.blogspot.com/2014/09/three-probe-temperature-monitor-for.html
+
+https://github.com/justindean/PitmasterPi
+
+https://hackaday.io/project/9515-bbq-wlan-thermometer
+
+https://www.youtube.com/watch?v=-JCOAqRopGM
+
