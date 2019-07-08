@@ -1,4 +1,4 @@
-
+## Component Table
 | Setup | Price |   Item |
 | ---- |-------|-------------|
 | min   | $55 USD | [ Raspberry Pi + Power Supply ](//amzn.to/2XtNlak) | 
@@ -9,5 +9,20 @@
 | full  | $27 USD | [ LCD Display](//www.sparkfun.com/products/14040) |
 | full  | $52 USD | [ Food Probe ](www.thermoworks.com/THS-113-177) |
 | full  | $50 USD | [ Open Lid Sensor ](//www.sparkfun.com/products/15244) |
+
+## Totals
+
+**Raspberry Pi** (rPi) = $55
+
+**Minimum Project** = rPi + $5
+
+**Half Monty** = Min + $73
+
+**Full Monty** = Half + $129
+
+**A La Carte** =Additional Food Probes (works with up to 4)= $50 /each
+ 
+
+
 
 <!-- | full  | $35 USD | [ Motor Controller Board](//www.sparkfun.com/products/14149) |  -->
